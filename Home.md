@@ -1,1 +1,1 @@
-Welcome to the YAM wiki!
+Table of contents
